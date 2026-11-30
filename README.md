@@ -6,6 +6,8 @@ I build open-source robotics software for FIRST Robotics Competition (FRC):
 autonomous path planning, robot-side control libraries, and AI tooling that
 improves robot code using logged data and simulation.
 
+Part-time software engineer (contract) at Speechify since Nov 2026, building internal tools for agentic code review.
+
 <p align="center">
   <a href="https://web-beta.bline-web.pages.dev/">
     <img src="https://github.com/edanliahovetsky/BLine-Web/raw/main/assets/readme/bline-web-demo.gif" alt="BLine Web editor demo" width="900">
