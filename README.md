@@ -9,7 +9,7 @@ improves robot code using logged data and simulation.
 Part-time software engineer (contract) at Speechify since Nov 2026, building internal tools for agentic code review.
 
 <p align="center">
-  <a href="https://web-beta.bline-web.pages.dev/">
+  <a href="https://bline.run">
     <img src="https://github.com/edanliahovetsky/BLine-Web/raw/main/assets/readme/bline-web-demo.gif" alt="BLine Web editor demo" width="900">
   </a>
 </p>
@@ -30,7 +30,7 @@ ceiling for new and veteran teams alike.
 
 [BLine-Lib](https://github.com/edanliahovetsky/BLine-Lib): Java robot library ·
 [BLine-Web](https://github.com/edanliahovetsky/BLine-Web): web/desktop path editor ·
-[Try the editor](https://web-beta.bline-web.pages.dev/) · [Docs](https://bline-docs.pages.dev/) ·
+[Try the editor](https://bline.run) · [Docs](https://docs.bline.run) ·
 [Chief Delphi thread](https://www.chiefdelphi.com/t/introducing-bline-a-new-rapid-polyline-autonomous-path-planning-suite/509778)
 
 ## wpilib-agent-tools
